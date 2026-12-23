@@ -32,8 +32,6 @@ public class Thermostat {
             System.out.println("Invalid season");
             return;
         }
-        System.out.println("Season: " + seasonName
-                + " and Temp: " + temp
-                + " C -> Mode: " + mode);
+        System.out.println("Season: " + seasonName + " and Temp: " + temp + " C -> Mode: " + mode);
     }
 }
