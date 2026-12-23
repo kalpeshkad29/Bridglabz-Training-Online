@@ -1,0 +1,30 @@
+import java.util.Scanner;
+import java.util.Arrays;
+
+public class rotate_left {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter array size: ");
+        int n = sc.nextInt();
+        if (n <= 0) {
+            System.out.println("Invalid array size");
+            sc.close();
+            return;
+        }
+        int[] arr = new int[n];
+        System.out.println("Enter array elements:");
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        System.out.print("Enter number of rotations: ");
+        int k = sc.nextInt();
+        k = Math.floorMod(k, n);
+        int[] result = new int[n];
+        for (int i = 0; i < n; i++) {
+            result[i] = arr[(i + k) % n];
+        }
+        System.out.println("Updated Shelf: "
+                + Arrays.toString(result));
+        sc.close();
+    }
+}
