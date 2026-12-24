@@ -5,6 +5,4 @@ public class calculate_age {
         int age= currentyear-birthyear;
         System.out.println("Harry's age in 2024 is "+ age);
     }
-
-
 }
