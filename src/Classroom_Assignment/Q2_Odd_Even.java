@@ -1,6 +1,6 @@
 package Classroom_Assignment;
 import java.util.Scanner;
-public class Odd_Even {
+public class Q2_Odd_Even {
     public static void main(String[] args){
         Scanner sc= new Scanner(System.in);
         int[] numbers=new int[5];
